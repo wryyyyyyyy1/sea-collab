@@ -1,0 +1,7 @@
+{
+  "name": "sea-collab",
+  "displayName": "sea 多仓协作",
+  "version": "1.0.0",
+  "description": "sea 多仓的主 Agent（项目经理 + 技术经理），以及 backend、frontend-hy、frontend-admin 三个子 Agent。",
+  "keywords": ["sea", "agents", "frontend", "backend"]
+}
