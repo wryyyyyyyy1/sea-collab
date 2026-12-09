@@ -1,6 +1,6 @@
 # sea 多仓协作
 
-私有 Cursor 插件，仓库地址：https://github.com/wryyyyyyyy1/sea-collab
+公开 Cursor 插件，仓库地址：https://github.com/wryyyyyyyy1/sea-collab
 
 - 规则 `rules/sea-lead.mdc`：项目经理 + 技术经理，打开工作区后自动生效
 - 子 Agent：`backend`、`frontend-hy`、`frontend-admin`
