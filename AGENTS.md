@@ -8,7 +8,7 @@
 - 插件清单 `plugins/sea-collab/.cursor-plugin/plugin.json`
 - 规则 `plugins/sea-collab/rules/sea-lead.mdc`：sea 多仓的主 Agent
 - 子 Agent：`plugins/sea-collab/agents/backend.md`、`plugins/sea-collab/agents/frontend-hy.md`、`plugins/sea-collab/agents/frontend-admin.md`
-- Skills：`plugins/sea-collab/skills/`（如 `github-usage-flow`）
+- Skills：`plugins/sea-collab/skills/`（如 `sea-git-sync`）
 
 ## 原则
 

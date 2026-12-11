@@ -1,7 +1,7 @@
 {
   "name": "sea-collab",
   "displayName": "sea 多仓协作",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "sea 多仓的主 Agent（项目经理 + 技术经理），以及 backend、frontend-hy、frontend-admin 三个子 Agent。",
   "author": {
     "name": "wryyyyyyyy1"
@@ -11,8 +11,9 @@
     "agents",
     "backend",
     "frontend",
-    "github",
+    "git",
     "sea",
+    "sea-git-sync",
     "skills"
   ]
 }
