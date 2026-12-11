@@ -14,16 +14,20 @@
         │   └── plugin.json
         ├── rules/
         │   └── sea-lead.mdc
-        └── agents/
-            ├── backend.md
-            ├── frontend-hy.md
-            └── frontend-admin.md
+        ├── agents/
+        │   ├── backend.md
+        │   ├── frontend-hy.md
+        │   └── frontend-admin.md
+        └── skills/
+            └── github-usage-flow/
+                └── SKILL.md
 ```
 
 ## 插件内容
 
 - 规则 `sea-lead.mdc`：项目经理 + 技术经理，打开工作区后自动生效
 - 子 Agent：`backend`、`frontend-hy`、`frontend-admin`
+- Skill：`github-usage-flow`（多仓 GitHub 提交/推送/PR 流程，可用 `/github-usage-flow` 调用）
 
 工作区根目录是当前打开的、同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/`、`sea-app/` 的文件夹，不写死盘符。
 
