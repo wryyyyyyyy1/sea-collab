@@ -33,3 +33,4 @@ alwaysApply: true
 - `sea-app` 不在本编制内，除非用户明确要求。
 - 子智能体互看不到历史对话，派发时要把完整上下文写进提示词。
 - 用户以 `pull` / `commit` / `push` 触发三仓同步时，按 skill `sea-git-sync` 执行。
+- 用户要把本插件装进指定工作区，或项目范围加载因连不上 GitHub 失败时，按 skill `sea-install-workspace` 执行。

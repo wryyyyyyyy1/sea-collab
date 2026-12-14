@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "workspaceOpen": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/resolve-plugin-path.js\"",
+        "timeout": 15
+      }
+    ]
+  }
+}
