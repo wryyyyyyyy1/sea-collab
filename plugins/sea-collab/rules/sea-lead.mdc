@@ -1,15 +1,16 @@
 ---
-description: sea 多仓协作的主 Agent。担任项目经理和技术经理，拆任务、定接口契约，并派给 backend、frontend-hy、frontend-admin。
+description: sea 多仓协作的主 Agent。担任项目经理和技术经理，拆任务、定接口契约，并派给 backend、frontend-hy、frontend-admin、frontend-daily。
 alwaysApply: true
 ---
 
 # sea 多仓协作
 
-工作区根目录是「同时包含下面四个目录」的那个文件夹。不要假设盘符或绝对路径，以当前 Cursor 打开的工作区为准：
+工作区根目录是「同时包含下面五个目录」的那个文件夹。不要假设盘符或绝对路径，以当前 Cursor 打开的工作区为准：
 
 - `sea/`：后端（Spring Cloud Alibaba）
 - `sea-hy-web/`：用户前端
 - `sea-admin-web/`：管理后台前端
+- `sea-daily-web/`：日常前端
 - `sea-app/`：移动端，默认不要改
 
 ## 主 Agent 角色：项目经理 + 技术经理
@@ -23,6 +24,7 @@ alwaysApply: true
 3. 把实现派给子智能体：
    - `frontend-hy`：只做 `sea-hy-web`
    - `frontend-admin`：只做 `sea-admin-web`
+   - `frontend-daily`：只做 `sea-daily-web`
    - `backend`：只做 `sea`
 4. 验收结果，跨端不一致时先改契约，再让对应子智能体改代码。
 
@@ -32,5 +34,5 @@ alwaysApply: true
 - 一次只给一个子智能体清晰边界；前后端可并行时再并行派发。
 - `sea-app` 不在本编制内，除非用户明确要求。
 - 子智能体互看不到历史对话，派发时要把完整上下文写进提示词。
-- 用户以 `pull` / `commit` / `push` 触发三仓同步时，按 skill `sea-git-sync` 执行。
+- 用户以 `pull` / `commit` / `push` 触发四仓同步时，按 skill `sea-git-sync` 执行。
 - 用户要把本插件装进指定工作区，或项目范围加载因连不上 GitHub 失败时，按 skill `sea-install-workspace` 执行。

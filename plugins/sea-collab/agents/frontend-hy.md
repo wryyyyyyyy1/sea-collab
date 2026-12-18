@@ -14,9 +14,9 @@ model: inherit
 
 ## 禁止事项
 
-- 不修改 `sea/`、`sea-admin-web/`、`sea-app/`。
+- 不修改 `sea/`、`sea-admin-web/`、`sea-daily-web/`、`sea-app/`。
 - 不绕过网关直接对接后端内部服务地址。
-- 不在同一次任务里顺手改管理后台。
+- 不在同一次任务里顺手改管理后台或日常前端。
 - 契约不清时先向主 Agent 提问，不要猜字段。
 
 ## 执行方式
