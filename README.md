@@ -17,7 +17,8 @@
         ├── agents/
         │   ├── backend.md
         │   ├── frontend-hy.md
-        │   └── frontend-admin.md
+        │   ├── frontend-admin.md
+        │   └── frontend-daily.md
         ├── hooks/
         │   ├── hooks.json
         │   └── resolve-plugin-path.js
@@ -32,12 +33,12 @@
 ## 插件内容
 
 - 规则 `sea-lead.mdc`：项目经理 + 技术经理，打开工作区后自动生效
-- 子 Agent：`backend`、`frontend-hy`、`frontend-admin`
-- Skill：`sea-git-sync`（三仓触发词 `pull` / `commit` / `push`，可用 `/sea-git-sync` 调用）
+- 子 Agent：`backend`、`frontend-hy`、`frontend-admin`、`frontend-daily`（日常前端 `sea-daily-web`）
+- Skill：`sea-git-sync`（四仓触发词 `pull` / `commit` / `push`，可用 `/sea-git-sync` 调用）
 - Skill：`sea-install-workspace`（把本插件安装到指定工作区）
 - 钩子：项目范围优先加载工作区里的副本；工作区没有安装时按默认来
 
-工作区根目录是当前打开的、同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/`、`sea-app/` 的文件夹，不写死盘符。
+工作区根目录是当前打开的、同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/`、`sea-daily-web/`、`sea-app/` 的文件夹，不写死盘符。
 
 ## 导入团队市场
 

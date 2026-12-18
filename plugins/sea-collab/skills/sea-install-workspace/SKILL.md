@@ -15,7 +15,7 @@ description: >-
 - 插件范围是**项目**（不是用户本地目录 `~/.cursor/plugins/local`，且安装清单里不是「只有 user」）：工作区里有带 `project` 标记的副本时，钩子返回该副本的绝对路径，Cursor 加载它，不必再等 GitHub。
 - 工作区下面没有这份安装，或标记不是 `project`：钩子输出 `{}`，按 Cursor 默认来（市场源或用户级插件）。
 
-不要写死盘符。工作区是用户指定的目录；没指定时，用当前打开的、同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/` 的那个文件夹。
+不要写死盘符。工作区是用户指定的目录；没指定时，用当前打开的、同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/`、`sea-daily-web/` 的那个文件夹。
 
 ## 执行
 

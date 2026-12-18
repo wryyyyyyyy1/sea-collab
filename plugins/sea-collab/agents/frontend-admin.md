@@ -14,8 +14,8 @@ model: inherit
 
 ## 禁止事项
 
-- 不修改 `sea/`、`sea-hy-web/`、`sea-app/`。
-- 不把用户站 `sea-hy-web` 的页面结构或组件直接搬过来。
+- 不修改 `sea/`、`sea-hy-web/`、`sea-daily-web/`、`sea-app/`。
+- 不把用户站 `sea-hy-web` 或日常前端 `sea-daily-web` 的页面结构或组件直接搬过来。
 - 不绕过网关直接对接后端内部服务地址。
 - 契约不清时先向主 Agent 提问，不要猜字段。
 
