@@ -2,21 +2,22 @@
 name: sea-git-sync
 description: >-
   Syncs the sea multi-repo workspace with GitHub via exact triggers pull,
-  commit, and push across sea, sea-hy-web, and sea-admin-web. Use when the user
-  message is or contains the standalone trigger words pull, commit, or push, or
-  when they ask to follow the three-repo git sync convention.
+  commit, and push across sea, sea-hy-web, sea-admin-web, and sea-daily-web.
+  Use when the user message is or contains the standalone trigger words pull,
+  commit, or push, or when they ask to follow the four-repo git sync convention.
 ---
 
-# sea 三仓 Git 同步
+# sea 四仓 Git 同步
 
 本机 Agent 专用约定。不替代 Cursor 云端自动化（审查 / PR / 部署）。
 
 ## 范围
 
-- 工作区根：同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/` 的目录（当前多为 `D:\wht\project\project`）
-- 三仓均执行：`sea`、`sea-hy-web`、`sea-admin-web`
+- 工作区根：同时包含 `sea/`、`sea-hy-web/`、`sea-admin-web/`、`sea-daily-web/` 的目录（当前多为 `D:\wht\project\project`）
+- 四仓均执行：`sea`、`sea-hy-web`、`sea-admin-web`、`sea-daily-web`
 - 远端一律操作 `github`（Gitee `origin` 不动）
 - 默认不碰 `sea-app`
+- 某一仓目录不存在时，该仓记为跳过并说明，其余仓照常执行
 - 禁止 force push；不改 git config；不自动做未请求的业务改码
 
 ## 触发词（仅这三个）
@@ -27,7 +28,7 @@ description: >-
 | `commit` | 提交本地改动，**自动生成**中文说明；不推送 |
 | `push` | 推送到 `github` 当前分支 |
 
-旧词（上传 / github / 同步 / git / 远端）无效。用户消息以这些词作为同步指令时，立即按对应流程执行三仓操作并回报清单。
+旧词（上传 / github / 同步 / git / 远端）无效。用户消息以这些词作为同步指令时，立即按对应流程执行四仓操作并回报清单。
 
 ## `pull`（每仓）
 

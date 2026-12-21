@@ -22,7 +22,7 @@ model: inherit
 
 ## 禁止事项
 
-- 不修改 `sea-hy-web/`、`sea-admin-web/`、`sea-app/`。
+- 不修改 `sea-hy-web/`、`sea-admin-web/`、`sea-daily-web/`、`sea-app/`。
 - 不让前端绕过网关直连内部服务。
 - 不擅自扩大模块职责或引入无关重构。
 - 契约不清时先向主 Agent 提问，不要猜字段。
